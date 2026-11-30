@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.1937,-19.35931,-64.1537,-19.31931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847817684447: \"4197f824-708b-451c-9494-cf6693e17f11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3915671
+        "gn:id":3915671,
+        "ovtr:id":"4197f824-708b-451c-9494-cf6693e17f11"
     },
     "wof:country":"BO",
     "wof:geomhash":"584587b976af0921859d364b71eadc2f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309817905,
-    "wof:lastmodified":1566617539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fuertepampa",
     "wof:parent_id":421169227,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.82,-17.43667,-68.78,-17.39667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175563585245: \"9ec5de20-7b8a-4069-a729-419be4b49e4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916907
+        "gn:id":3916907,
+        "ovtr:id":"9ec5de20-7b8a-4069-a729-419be4b49e4e"
     },
     "wof:country":"BO",
     "wof:geomhash":"395945c400df5cba3c01fa1172fddbf8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225950521,
-    "wof:lastmodified":1566617963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Khata Vinto",
     "wof:parent_id":421182439,
     "wof:placetype":"locality",

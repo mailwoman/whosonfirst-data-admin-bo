@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.15333,-17.57,-67.11333,-17.53",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253665810571: \"3ca72f69-e75e-4ce1-b4c9-b9f7c49d3068\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914889
+        "gn:id":3914889,
+        "ovtr:id":"3ca72f69-e75e-4ce1-b4c9-b9f7c49d3068"
     },
     "wof:country":"BO",
     "wof:geomhash":"52576a1cd2a39ff5156eade17fb09ad8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209814523,
-    "wof:lastmodified":1566616895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huancarami",
     "wof:parent_id":421187927,
     "wof:placetype":"locality",

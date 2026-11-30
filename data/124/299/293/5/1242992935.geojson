@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.73667,-19.32,-63.69667,-19.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807576808108: \"37ed4325-5489-4df1-a345-3b1cdfb1d36c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914093
+        "gn:id":3914093,
+        "ovtr:id":"37ed4325-5489-4df1-a345-3b1cdfb1d36c"
     },
     "wof:country":"BO",
     "wof:geomhash":"d29b000d9cbbbc5c3c39a7c3196a5d13",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242992935,
-    "wof:lastmodified":1566617773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iripiti",
     "wof:parent_id":1092009601,
     "wof:placetype":"locality",

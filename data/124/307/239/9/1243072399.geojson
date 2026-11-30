@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.71142,-18.20302,-67.67142,-18.16302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957881567494: \"333b5964-099b-4f2a-8dbd-b2a341b9c24d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916031
+        "gn:id":3916031,
+        "ovtr:id":"333b5964-099b-4f2a-8dbd-b2a341b9c24d"
     },
     "wof:country":"BO",
     "wof:geomhash":"bdf6f3aa409f21de584130da14476fdd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243072399,
-    "wof:lastmodified":1566617609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Tulu Tulluni",
     "wof:parent_id":1092007807,
     "wof:placetype":"locality",

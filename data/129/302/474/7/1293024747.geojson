@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.53667,-17.82,-68.49667,-17.78",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665261814349: \"ffdc7dc3-b32a-42e0-aff7-4f8e1c290727\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913608
+        "gn:id":3913608,
+        "ovtr:id":"ffdc7dc3-b32a-42e0-aff7-4f8e1c290727"
     },
     "wof:country":"BO",
     "wof:geomhash":"b27eacc0c44aaae9e35d949d7c5e33d1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293024747,
-    "wof:lastmodified":1566616245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jankhoyo",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

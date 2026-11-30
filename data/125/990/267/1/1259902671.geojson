@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.49316,-18.78358,-68.45316,-18.74358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514986103637: \"7e6c2cbb-2b3f-471c-9044-acccd84d4b62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916558
+        "gn:id":3916558,
+        "ovtr:id":"7e6c2cbb-2b3f-471c-9044-acccd84d4b62"
     },
     "wof:country":"BO",
     "wof:geomhash":"1858aab65573abdc54e46bd3546dfdd6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259902671,
-    "wof:lastmodified":1566617851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Pakkollu",
     "wof:parent_id":1092007939,
     "wof:placetype":"locality",

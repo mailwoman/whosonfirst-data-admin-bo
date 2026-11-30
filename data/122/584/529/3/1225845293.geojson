@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.07473,-15.45313,-69.03473,-15.41313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482071091635: \"e830d29d-8f75-4a34-9023-d6f8193e7fcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3919640
+        "gn:id":3919640,
+        "ovtr:id":"e830d29d-8f75-4a34-9023-d6f8193e7fcb"
     },
     "wof:country":"BO",
     "wof:geomhash":"66515921dff4317a5048b90679182787",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225845293,
-    "wof:lastmodified":1566618135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chonjnacala",
     "wof:parent_id":1092007003,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.86685,-21.26105,-64.82685,-21.22105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978692473660: \"497e4452-de96-4d4e-898f-aa1881056acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3915069
+        "gn:id":3915069,
+        "ovtr:id":"497e4452-de96-4d4e-898f-aa1881056acc"
     },
     "wof:country":"BO",
     "wof:geomhash":"886f9f325d70c014268c6a72c8e2627d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225829669,
-    "wof:lastmodified":1566618130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huacatas",
     "wof:parent_id":1092010287,
     "wof:placetype":"locality",

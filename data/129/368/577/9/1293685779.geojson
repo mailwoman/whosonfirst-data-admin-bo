@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.04779,-18.7881,-68.00779,-18.7481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826913681895: \"8e04c26c-371a-4f2c-97dd-cd395e68e419\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3915968
+        "gn:id":3915968,
+        "ovtr:id":"8e04c26c-371a-4f2c-97dd-cd395e68e419"
     },
     "wof:country":"BO",
     "wof:geomhash":"a252acb4ba13e87eb2a276ef628e2db2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293685779,
-    "wof:lastmodified":1566616208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Villa de Rosario Uyuni",
     "wof:parent_id":1092007939,
     "wof:placetype":"locality",

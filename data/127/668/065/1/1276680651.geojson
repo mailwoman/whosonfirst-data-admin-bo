@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.17366,-11.48721,-68.13366,-11.44721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527240917523: \"b15ba547-1026-425d-9211-8807a2037e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502934
+        "gn:id":11502934,
+        "ovtr:id":"b15ba547-1026-425d-9211-8807a2037e1b"
     },
     "wof:country":"BO",
     "wof:geomhash":"c032be30e42bafd8a03e1306c07b5c28",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276680651,
-    "wof:lastmodified":1566616492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alto Monte el Pinopollo Samaria",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

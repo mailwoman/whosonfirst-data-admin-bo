@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.34953,-20.45218,-66.30953,-20.41218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828296533693: \"e47f68de-b81b-4f2e-b7cf-f3e8dce86b00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920901
+        "gn:id":3920901,
+        "ovtr:id":"e47f68de-b81b-4f2e-b7cf-f3e8dce86b00"
     },
     "wof:country":"BO",
     "wof:geomhash":"be64d48d3204f4acc5447b3874d2e3c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343582701,
-    "wof:lastmodified":1566615905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chifluyo",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

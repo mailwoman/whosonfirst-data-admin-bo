@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.35333,-17.53667,-67.31333,-17.49667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137685131779: \"504e4977-befc-4900-ba28-ce2443ae999e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913161
+        "gn:id":3913161,
+        "ovtr:id":"504e4977-befc-4900-ba28-ce2443ae999e"
     },
     "wof:country":"BO",
     "wof:geomhash":"e677838ce688837c9fd2bb227b79201a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310605957,
-    "wof:lastmodified":1566617314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juntuta",
     "wof:parent_id":421187927,
     "wof:placetype":"locality",

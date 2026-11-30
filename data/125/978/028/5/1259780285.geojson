@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.92346,-18.89098,-65.88346,-18.85098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831073820552: \"f47a8f23-c85c-497f-abcf-6a2a5a170d95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3902695
+        "gn:id":3902695,
+        "ovtr:id":"f47a8f23-c85c-497f-abcf-6a2a5a170d95"
     },
     "wof:country":"BO",
     "wof:geomhash":"fa6d5a63e6df2762036ed500ca530f90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259780285,
-    "wof:lastmodified":1566617883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tomaicuri",
     "wof:parent_id":1092008791,
     "wof:placetype":"locality",

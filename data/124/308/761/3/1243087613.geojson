@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.17025,-20.28248,-63.13025,-20.24248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789833879028: \"e890ebe1-66a1-4bdc-9418-a5585af6cb2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913912
+        "gn:id":3913912,
+        "ovtr:id":"e890ebe1-66a1-4bdc-9418-a5585af6cb2a"
     },
     "wof:country":"BO",
     "wof:geomhash":"bb29dd605823b0861d60d5400cd613f5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243087613,
-    "wof:lastmodified":1566617635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Itatique",
     "wof:parent_id":1092009601,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.13667,-19.70333,-65.09667,-19.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564697020542: \"40ad0e8b-dfb2-4bef-99d5-3f5222aa4b5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914808
+        "gn:id":3914808,
+        "ovtr:id":"40ad0e8b-dfb2-4bef-99d5-3f5222aa4b5b"
     },
     "wof:country":"BO",
     "wof:geomhash":"d8dffc197d853f77300d25b3c283e762",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260204621,
-    "wof:lastmodified":1566617048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huarahuara",
     "wof:parent_id":1092008991,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.52,-16.62,-68.48,-16.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911027061840: \"d810ce11-0993-4eb4-92e3-e866cb7e21a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3907995
+        "gn:id":3907995,
+        "ovtr:id":"d810ce11-0993-4eb4-92e3-e866cb7e21a8"
     },
     "wof:country":"BO",
     "wof:geomhash":"321f1843a3b77cda06bee4dbd0695a72",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310011995,
-    "wof:lastmodified":1566617209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pichuni",
     "wof:parent_id":421197575,
     "wof:placetype":"locality",

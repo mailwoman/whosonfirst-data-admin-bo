@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.44688,-13.76406,-65.40688,-13.72406",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071166811178: \"7c3433b2-5f65-46f1-87d2-4db7964cee32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":10.0,
@@ -41,6 +47,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3905007,
+        "ovtr:id":"7c3433b2-5f65-46f1-87d2-4db7964cee32",
         "wk:page":"Santa_Ana_del_Yacum%E2%80%A6"
     },
     "wof:country":"BO",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209107927,
-    "wof:lastmodified":1566616884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Ana de Yacuma",
     "wof:parent_id":85632623,
     "wof:placetype":"locality",

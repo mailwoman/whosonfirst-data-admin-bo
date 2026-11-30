@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.91093,-11.60501,-68.87093,-11.56501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472409100454: \"5d663e58-5f60-469a-8e72-f1859289821b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11469107
+        "gn:id":11469107,
+        "ovtr:id":"5d663e58-5f60-469a-8e72-f1859289821b"
     },
     "wof:country":"BO",
     "wof:geomhash":"bbdea63263745da4e6f9e720b76624a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276788837,
-    "wof:lastmodified":1566616541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manurini",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

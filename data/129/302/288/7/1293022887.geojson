@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.87065,-11.11892,-67.83065,-11.07892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765740443000: \"1e8ff947-a68b-4ab9-bfe5-f454f20f8472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11504576
+        "gn:id":11504576,
+        "ovtr:id":"1e8ff947-a68b-4ab9-bfe5-f454f20f8472"
     },
     "wof:country":"BO",
     "wof:geomhash":"7e60dff95270d6b51197d2c6d0406999",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293022887,
-    "wof:lastmodified":1566616243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaldana",
     "wof:parent_id":1092008501,
     "wof:placetype":"locality",

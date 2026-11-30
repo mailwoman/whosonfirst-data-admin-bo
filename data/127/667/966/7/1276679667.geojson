@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.11174,-20.62987,-68.07174,-20.58987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646641497192: \"69e2b37f-bdde-48cb-afe5-ba5536a403f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916493
+        "gn:id":3916493,
+        "ovtr:id":"69e2b37f-bdde-48cb-afe5-ba5536a403f9"
     },
     "wof:country":"BO",
     "wof:geomhash":"6a00868e4b8a4b401655d8618613afbc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276679667,
-    "wof:lastmodified":1566616473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Paymirumi",
     "wof:parent_id":421177659,
     "wof:placetype":"locality",

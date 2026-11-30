@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.95291,-18.27977,-67.91291,-18.23977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765529206259: \"23f3f9d1-2f62-46e7-a442-fe29699f2c3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3902057
+        "gn:id":3902057,
+        "ovtr:id":"23f3f9d1-2f62-46e7-a442-fe29699f2c3a"
     },
     "wof:country":"BO",
     "wof:geomhash":"c940572aa91609aa9ddead03c30f8a68",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276232753,
-    "wof:lastmodified":1566616544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umamarca",
     "wof:parent_id":1092007807,
     "wof:placetype":"locality",

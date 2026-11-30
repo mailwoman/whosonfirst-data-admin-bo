@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.28667,-17.93667,-68.24667,-17.89667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194236544376: \"99c1fd43-4a97-4348-8744-8cdeee938c3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906332
+        "gn:id":3906332,
+        "ovtr:id":"99c1fd43-4a97-4348-8744-8cdeee938c3a"
     },
     "wof:country":"BO",
     "wof:geomhash":"2cb6374cf5f0a6fad18602ae8368426d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209820321,
-    "wof:lastmodified":1566616762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Romero Kota",
     "wof:parent_id":1092008123,
     "wof:placetype":"locality",

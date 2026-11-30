@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.72,-20.70333,-67.68,-20.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389539312993: \"40ced751-3545-4202-a23a-304ec6fbc4f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3903833
+        "gn:id":3903833,
+        "ovtr:id":"40ced751-3545-4202-a23a-304ec6fbc4f7"
     },
     "wof:country":"BO",
     "wof:geomhash":"168ceb687e8c8544069eb9a449731642",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276357663,
-    "wof:lastmodified":1566616480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sutulcha",
     "wof:parent_id":421193357,
     "wof:placetype":"locality",

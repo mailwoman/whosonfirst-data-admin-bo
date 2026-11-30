@@ -27,6 +27,12 @@
     "lbl:bbox":"-63.35333,-20.62,-63.31333,-20.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577835349183: \"8b4d6d56-b960-4385-becd-3d37c75a2fcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3904211
+        "gn:id":3904211,
+        "ovtr:id":"8b4d6d56-b960-4385-becd-3d37c75a2fcd"
     },
     "wof:country":"BO",
     "wof:geomhash":"409702ed1e995241aa83347f486f79c0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276137111,
-    "wof:lastmodified":1566616507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sipotindi",
     "wof:parent_id":1092005959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.68077,-20.76054,-67.64077,-20.72054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307476789462: \"365ca44e-c9c7-471d-b8a9-c64b399cf444\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901551
+        "gn:id":3901551,
+        "ovtr:id":"365ca44e-c9c7-471d-b8a9-c64b399cf444"
     },
     "wof:country":"BO",
     "wof:geomhash":"2160a1e6755f1ea0750d2c310a018161",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242571985,
-    "wof:lastmodified":1566617668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Martin Colchak",
     "wof:parent_id":421193357,
     "wof:placetype":"locality",

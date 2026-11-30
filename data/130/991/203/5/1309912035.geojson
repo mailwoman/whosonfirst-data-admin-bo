@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.17,-17.18667,-69.13,-17.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020650414030: \"c970ea50-51cf-45d9-90e6-2abba6380c79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924322
+        "gn:id":3924322,
+        "ovtr:id":"c970ea50-51cf-45d9-90e6-2abba6380c79"
     },
     "wof:country":"BO",
     "wof:geomhash":"f141459d8c707ebecca711a912ae904f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309912035,
-    "wof:lastmodified":1566617481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alaconi",
     "wof:parent_id":1092007133,
     "wof:placetype":"locality",

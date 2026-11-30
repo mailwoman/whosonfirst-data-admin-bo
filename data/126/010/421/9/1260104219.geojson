@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.25333,-17.32,-68.21333,-17.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825609973651: \"ee820918-627f-4af9-92d5-61b62b261c81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917518
+        "gn:id":3917518,
+        "ovtr:id":"ee820918-627f-4af9-92d5-61b62b261c81"
     },
     "wof:country":"BO",
     "wof:geomhash":"fc7a90f15d85142cf48529587f38eb55",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260104219,
-    "wof:lastmodified":1566617089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Challco",
     "wof:parent_id":421182439,
     "wof:placetype":"locality",

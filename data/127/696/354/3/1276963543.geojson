@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.91243,-21.15932,-63.87243,-21.11932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636631363538: \"fb35f61e-c9ae-4318-82c8-9e5b8b22408a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913856
+        "gn:id":3913856,
+        "ovtr:id":"fb35f61e-c9ae-4318-82c8-9e5b8b22408a"
     },
     "wof:country":"BO",
     "wof:geomhash":"7a8755d3af140870565218e8d6e44f30",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276963543,
-    "wof:lastmodified":1566616596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivopeti",
     "wof:parent_id":421169235,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.32,-16.57,-68.28,-16.53",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678992989468: \"3b379b4f-8c16-4f42-98c4-189b69d9fd5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3909525
+        "gn:id":3909525,
+        "ovtr:id":"3b379b4f-8c16-4f42-98c4-189b69d9fd5c"
     },
     "wof:country":"BO",
     "wof:geomhash":"f17d403c448bd0478c4f27f8148de819",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293293625,
-    "wof:lastmodified":1566616289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nina Chiri",
     "wof:parent_id":421197575,
     "wof:placetype":"locality",

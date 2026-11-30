@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.65547,-18.18067,-68.61547,-18.14067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864567288571: \"aabb9723-ea48-46cc-96be-926eccb1bf03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3923906
+        "gn:id":3923906,
+        "ovtr:id":"aabb9723-ea48-46cc-96be-926eccb1bf03"
     },
     "wof:country":"BO",
     "wof:geomhash":"027bc3dacf59052f77a3947b9fc9e0f1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243171129,
-    "wof:lastmodified":1566617806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Antacollo",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

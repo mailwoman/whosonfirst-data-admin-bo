@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.11012,-18.30028,-68.07012,-18.26028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957382249199: \"530b5a9b-e9f5-4ea9-9324-311e16617a31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917130
+        "gn:id":3917130,
+        "ovtr:id":"530b5a9b-e9f5-4ea9-9324-311e16617a31"
     },
     "wof:country":"BO",
     "wof:geomhash":"6de6437f519c4fa72c35fc816ce7f37a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226265475,
-    "wof:lastmodified":1566617985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Huna Jokho",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.88128,-19.85223,-65.84128,-19.81223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343936746935: \"f8e36b8b-a49b-4448-9433-40c7bd4983df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3903563
+        "gn:id":3903563,
+        "ovtr:id":"f8e36b8b-a49b-4448-9433-40c7bd4983df"
     },
     "wof:country":"BO",
     "wof:geomhash":"500b03db99feee95c301743b23e003b4",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1343949879,
-    "wof:lastmodified":1636495175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambo",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

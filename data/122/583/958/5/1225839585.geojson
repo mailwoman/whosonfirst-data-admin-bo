@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.34824,-18.3342,-66.30824,-18.2942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623746641662: \"ffe42080-e3b7-4c01-9dce-73d60a1ae121\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472700
+        "gn:id":8472700,
+        "ovtr:id":"ffe42080-e3b7-4c01-9dce-73d60a1ae121"
     },
     "wof:country":"BO",
     "wof:geomhash":"59bd082de921bcd5910374b24269754d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225839585,
-    "wof:lastmodified":1566618141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colluma",
     "wof:parent_id":1092008665,
     "wof:placetype":"locality",

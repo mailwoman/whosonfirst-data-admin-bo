@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.75333,-17.63667,-65.71333,-17.59667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037743895408: \"70a2b041-1d31-4fb3-ae65-99615878b65a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3907445
+        "gn:id":3907445,
+        "ovtr:id":"70a2b041-1d31-4fb3-ae65-99615878b65a"
     },
     "wof:country":"BO",
     "wof:geomhash":"42c9aa23fddad41d901aa43756287fe5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243376435,
-    "wof:lastmodified":1566617630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pucahuasi",
     "wof:parent_id":1092006291,
     "wof:placetype":"locality",

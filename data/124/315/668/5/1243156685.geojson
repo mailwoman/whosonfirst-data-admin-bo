@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.92384,-21.43981,-63.88384,-21.39981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271972548111: \"e8d8d734-4113-4219-bdab-d9fcf64a496d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3912134
+        "gn:id":3912134,
+        "ovtr:id":"e8d8d734-4113-4219-bdab-d9fcf64a496d"
     },
     "wof:country":"BO",
     "wof:geomhash":"7ec98249cf53fc3bbc8b9080eb916576",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243156685,
-    "wof:lastmodified":1566617711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagunita",
     "wof:parent_id":1092010191,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.72854,-21.494,-65.68854,-21.454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615950450176: \"79e00e09-cbb0-4b06-b373-6550849c7a52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913144
+        "gn:id":3913144,
+        "ovtr:id":"79e00e09-cbb0-4b06-b373-6550849c7a52"
     },
     "wof:country":"BO",
     "wof:geomhash":"f1c2b4be072bca2ebc9581ee47d7bee2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309927211,
-    "wof:lastmodified":1566617522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurcuma",
     "wof:parent_id":1092009203,
     "wof:placetype":"locality",

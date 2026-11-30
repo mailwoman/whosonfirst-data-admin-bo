@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.01659,-19.92744,-66.97659,-19.88744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422193887282: \"8fd0780f-0009-4297-8cf6-dea1cbc3c18d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924201
+        "gn:id":3924201,
+        "ovtr:id":"8fd0780f-0009-4297-8cf6-dea1cbc3c18d"
     },
     "wof:country":"BO",
     "wof:geomhash":"90d053f071191234e7ffde504f36c5f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260307135,
-    "wof:lastmodified":1566617026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alpacan",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

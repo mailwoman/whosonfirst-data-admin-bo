@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.75333,-17.87,-66.71333,-17.83",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835051535225: \"7e278090-f0a4-42ac-8445-3c8a5e454964\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3922679
+        "gn:id":3922679,
+        "ovtr:id":"7e278090-f0a4-42ac-8445-3c8a5e454964"
     },
     "wof:country":"BO",
     "wof:geomhash":"91ae902086d80129b179cc25c0640a34",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360308063,
-    "wof:lastmodified":1566617348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calacarita",
     "wof:parent_id":421187927,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.47405,-18.32449,-65.43405,-18.28449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044730735992: \"ef2ca81e-4fcc-45cb-8b63-d7b06279798c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3921284
+        "gn:id":3921284,
+        "ovtr:id":"ef2ca81e-4fcc-45cb-8b63-d7b06279798c"
     },
     "wof:country":"BO",
     "wof:geomhash":"69df1ddf2ce65421cfe8a172d0352c49",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310213695,
-    "wof:lastmodified":1566617261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chamaca",
     "wof:parent_id":1092006697,
     "wof:placetype":"locality",

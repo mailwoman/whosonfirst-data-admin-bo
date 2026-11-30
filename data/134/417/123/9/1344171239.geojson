@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.09359,-20.93908,-64.05359,-20.89908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935470517241: \"60811bea-27e5-42a1-baf6-a52e11aeb140\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3907948
+        "gn:id":3907948,
+        "ovtr:id":"60811bea-27e5-42a1-baf6-a52e11aeb140"
     },
     "wof:country":"BO",
     "wof:geomhash":"f56f8fc7d658074d827c516443da5011",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344171239,
-    "wof:lastmodified":1566615927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilcamayo",
     "wof:parent_id":1092005923,
     "wof:placetype":"locality",

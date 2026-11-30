@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.5535,-18.62355,-68.5135,-18.58355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946864291160: \"ba8b2ceb-c8ee-4c8f-b75f-c1214d381b95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917099
+        "gn:id":3917099,
+        "ovtr:id":"ba8b2ceb-c8ee-4c8f-b75f-c1214d381b95"
     },
     "wof:country":"BO",
     "wof:geomhash":"c45e5bcc1d9e544f82029f8ef72b847e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292999919,
-    "wof:lastmodified":1566616263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Ituni",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

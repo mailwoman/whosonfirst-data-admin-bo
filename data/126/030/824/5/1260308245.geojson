@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.50229,-11.76224,-68.46229,-11.72224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552243069550: \"9c7683b4-11e9-424a-beaa-4165d433d79a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11503711
+        "gn:id":11503711,
+        "ovtr:id":"9c7683b4-11e9-424a-beaa-4165d433d79a"
     },
     "wof:country":"BO",
     "wof:geomhash":"1a40219e69097a5c5415ee8daf649fd4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260308245,
-    "wof:lastmodified":1566617028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musunvita",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

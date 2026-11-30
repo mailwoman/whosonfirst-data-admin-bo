@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.57,-17.30333,-69.53,-17.26333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192483742077: \"087e0fda-e822-476c-a38a-e0ecb7e42c0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913464
+        "gn:id":3913464,
+        "ovtr:id":"087e0fda-e822-476c-a38a-e0ecb7e42c0a"
     },
     "wof:country":"BO",
     "wof:geomhash":"44e265ebc03961aff7a95383deb3ba37",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242897811,
-    "wof:lastmodified":1566617657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatuni Alto",
     "wof:parent_id":1092007133,
     "wof:placetype":"locality",

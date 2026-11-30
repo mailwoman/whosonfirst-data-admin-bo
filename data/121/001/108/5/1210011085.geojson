@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.29229,-22.71655,-64.25229,-22.67655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296798888756: \"d2d45689-d3c0-4e2d-8008-23576ceed5dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3923674
+        "gn:id":3923674,
+        "ovtr:id":"d2d45689-d3c0-4e2d-8008-23576ceed5dc"
     },
     "wof:country":"BO",
     "wof:geomhash":"5e24d1cf4be9f83db2e6b0fa7178e40d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1210011085,
-    "wof:lastmodified":1566616916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arrosales",
     "wof:parent_id":-4,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.92,-16.68667,-67.88,-16.64667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205045991941: \"1eba40a6-54ee-4ac7-a579-6c835811881d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906778
+        "gn:id":3906778,
+        "ovtr:id":"1eba40a6-54ee-4ac7-a579-6c835811881d"
     },
     "wof:country":"BO",
     "wof:geomhash":"04d97b5b8edd7c3eac4d894ad816cb1d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259980255,
-    "wof:lastmodified":1566617831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quillhuana",
     "wof:parent_id":421177667,
     "wof:placetype":"locality",

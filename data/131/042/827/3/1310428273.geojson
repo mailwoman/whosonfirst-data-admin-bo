@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.37915,-19.65721,-67.33915,-19.61721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406964310042: \"7428db27-7f47-4faf-bad7-e9d2ef5582e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3911465
+        "gn:id":3911465,
+        "ovtr:id":"7428db27-7f47-4faf-bad7-e9d2ef5582e4"
     },
     "wof:country":"BO",
     "wof:geomhash":"68de0c8bfd0f34cc8ba2547d189f7c9c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310428273,
-    "wof:lastmodified":1566617219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lipi Pujio",
     "wof:parent_id":1092007893,
     "wof:placetype":"locality",

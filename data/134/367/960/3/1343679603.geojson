@@ -27,6 +27,12 @@
     "lbl:bbox":"-64.77,-18.83667,-64.73,-18.79667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242710998296: \"a0083907-14b9-44ef-9a83-0bc08c8f9161\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3902623
+        "gn:id":3902623,
+        "ovtr:id":"a0083907-14b9-44ef-9a83-0bc08c8f9161"
     },
     "wof:country":"BO",
     "wof:geomhash":"27eb540a14de00a7cfc14a6bd9d23ad3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343679603,
-    "wof:lastmodified":1566615910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torcotarca",
     "wof:parent_id":1092006241,
     "wof:placetype":"locality",

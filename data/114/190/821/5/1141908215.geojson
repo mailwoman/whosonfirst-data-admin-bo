@@ -15,6 +15,13 @@
     "lbl:longitude":-64.349985,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3923154: \"Bermejo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3923154"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -178,7 +185,9 @@
         421182443
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":3923154
+    },
     "wof:country":"BO",
     "wof:created":1499130851,
     "wof:geomhash":"67b7ac76a8281adb68372da343fa29e6",
@@ -192,7 +201,7 @@
         }
     ],
     "wof:id":1141908215,
-    "wof:lastmodified":1636495362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bermejo",
     "wof:parent_id":421182443,
     "wof:placetype":"locality",

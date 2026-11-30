@@ -27,6 +27,12 @@
     "lbl:bbox":"-62.72,-17.73667,-62.68,-17.69667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637919638032: \"c1978e26-b8f3-4145-9894-617d84f5ca2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3912354
+        "gn:id":3912354,
+        "ovtr:id":"c1978e26-b8f3-4145-9894-617d84f5ca2a"
     },
     "wof:country":"BO",
     "wof:geomhash":"ef3b6e2c48ecf9d6ac29274963d20e7f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209938785,
-    "wof:lastmodified":1566616808,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Colina",
     "wof:parent_id":1092009543,
     "wof:placetype":"locality",

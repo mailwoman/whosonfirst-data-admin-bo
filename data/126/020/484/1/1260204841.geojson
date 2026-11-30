@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.16174,-20.76623,-68.12174,-20.72623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240747524082: \"21c4835d-fd25-466c-a961-b09321109b14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3903420
+        "gn:id":3903420,
+        "ovtr:id":"21c4835d-fd25-466c-a961-b09321109b14"
     },
     "wof:country":"BO",
     "wof:geomhash":"6252d2012afee2d0d8d97e6022b470c9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260204841,
-    "wof:lastmodified":1566617046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapis",
     "wof:parent_id":421193357,
     "wof:placetype":"locality",

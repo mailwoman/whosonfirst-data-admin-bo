@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.49114,-22.09745,-65.45114,-22.05745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844302997646: \"da859f14-4699-405f-a421-33261e37c0dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901107
+        "gn:id":3901107,
+        "ovtr:id":"da859f14-4699-405f-a421-33261e37c0dc"
     },
     "wof:country":"BO",
     "wof:geomhash":"648182d2ee749f2376fb86495b5f8dfe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293710577,
-    "wof:lastmodified":1566616153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanalpa",
     "wof:parent_id":421177661,
     "wof:placetype":"locality",

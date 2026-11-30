@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.71359,-19.68649,-67.67359,-19.64649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787512595801: \"a0b367dd-4e29-4dc2-8f1f-ad7eebede1a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3908926
+        "gn:id":3908926,
+        "ovtr:id":"a0b367dd-4e29-4dc2-8f1f-ad7eebede1a1"
     },
     "wof:country":"BO",
     "wof:geomhash":"3ec5a371b62b43ec938f0b381d7d20f1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259984679,
-    "wof:lastmodified":1566617832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa Kollu",
     "wof:parent_id":1092007893,
     "wof:placetype":"locality",

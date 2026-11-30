@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.62,-17.23667,-69.58,-17.19667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525273521680: \"62145752-05fa-4b7a-8049-dba8f4f54e96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901392
+        "gn:id":3901392,
+        "ovtr:id":"62145752-05fa-4b7a-8049-dba8f4f54e96"
     },
     "wof:country":"BO",
     "wof:geomhash":"ebed6ef3de4455a214953538d26f879f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343360063,
-    "wof:lastmodified":1566615757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viscachani",
     "wof:parent_id":1092007133,
     "wof:placetype":"locality",

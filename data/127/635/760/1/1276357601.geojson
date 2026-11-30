@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.47715,-19.18708,-65.43715,-19.14708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151133828239: \"0f6149da-8dd8-4c2e-b450-d9ea6335e6fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917062
+        "gn:id":3917062,
+        "ovtr:id":"0f6149da-8dd8-4c2e-b450-d9ea6335e6fe"
     },
     "wof:country":"BO",
     "wof:geomhash":"47af5dfb6530d869ec85316e5dd2bf49",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276357601,
-    "wof:lastmodified":1566616479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Janac Tirina",
     "wof:parent_id":1092008843,
     "wof:placetype":"locality",

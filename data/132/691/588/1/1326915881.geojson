@@ -26,6 +26,12 @@
     "lbl:bbox":"-62.57822,-19.57045,-62.53822,-19.53045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229811636312: \"b2684624-20ea-429e-83c2-76a363f97381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914372
+        "gn:id":3914372,
+        "ovtr:id":"b2684624-20ea-429e-83c2-76a363f97381"
     },
     "wof:country":"BO",
     "wof:geomhash":"37f49fdd251b111f220cd49d49eddc3a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326915881,
-    "wof:lastmodified":1566615724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibosiriri",
     "wof:parent_id":1092009601,
     "wof:placetype":"locality",

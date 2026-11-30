@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.78527,-11.66319,-68.74527,-11.62319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557668066895: \"66dd30ba-bcfe-4d23-aa90-8f2e5832aeba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11469168
+        "gn:id":11469168,
+        "ovtr:id":"66dd30ba-bcfe-4d23-aa90-8f2e5832aeba"
     },
     "wof:country":"BO",
     "wof:geomhash":"fb893925e3148a1bc6191271880fec52",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327426343,
-    "wof:lastmodified":1566615744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capernaun",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

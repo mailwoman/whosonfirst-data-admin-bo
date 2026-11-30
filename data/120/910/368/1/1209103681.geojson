@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.58369,-10.96894,-69.54369,-10.92894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734982018459: \"8541ff9a-dde6-4b19-9bee-9d05f33a9cd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3923056,
+        "ovtr:id":"8541ff9a-dde6-4b19-9bee-9d05f33a9cd7",
         "wk:page":"Bolpebra"
     },
     "wof:country":"BO",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209103681,
-    "wof:lastmodified":1566616884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolpebra",
     "wof:parent_id":85632623,
     "wof:placetype":"locality",

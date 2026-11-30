@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.44956,-11.49367,-68.40956,-11.45367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788139086430: \"2684f22e-c0ad-419e-b171-e6b5a79b969e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502913
+        "gn:id":11502913,
+        "ovtr:id":"2684f22e-c0ad-419e-b171-e6b5a79b969e"
     },
     "wof:country":"BO",
     "wof:geomhash":"af1ca7ea80477a560c0dce30f42b6572",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343483377,
-    "wof:lastmodified":1566615813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puesto Espana",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

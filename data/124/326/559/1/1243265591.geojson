@@ -27,6 +27,12 @@
     "lbl:bbox":"-64.17,-13.23667,-64.13,-13.19667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079215423068: \"65736e5c-cfc8-4795-9ee8-aa02aaa1f5ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3923030
+        "gn:id":3923030,
+        "ovtr:id":"65736e5c-cfc8-4795-9ee8-aa02aaa1f5ce"
     },
     "wof:country":"BO",
     "wof:geomhash":"51d1750a07b5152df9307f4f8db5d048",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243265591,
-    "wof:lastmodified":1566617809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boroica",
     "wof:parent_id":1092005711,
     "wof:placetype":"locality",

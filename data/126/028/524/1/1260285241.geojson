@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.47,-16.40333,-68.43,-16.36333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903312413811: \"9ab49be1-b30b-4722-bbbb-e21fcc2da1f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3908685
+        "gn:id":3908685,
+        "ovtr:id":"9ab49be1-b30b-4722-bbbb-e21fcc2da1f9"
     },
     "wof:country":"BO",
     "wof:geomhash":"1560297cc8086b5f82219c9974b4e34e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260285241,
-    "wof:lastmodified":1566617086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampacalla",
     "wof:parent_id":421197575,
     "wof:placetype":"locality",

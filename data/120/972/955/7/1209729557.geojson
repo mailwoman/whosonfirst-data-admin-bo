@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.28454,-19.17871,-65.24454,-19.13871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609396409130: \"efbb465c-a856-4e92-a818-7cce67ef5097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9165875
+        "gn:id":9165875,
+        "ovtr:id":"efbb465c-a856-4e92-a818-7cce67ef5097"
     },
     "wof:country":"BO",
     "wof:geomhash":"e501dc0b8291386ed054473dd9d5b282",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1209729557,
-    "wof:lastmodified":1566616900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa del Carmen",
     "wof:parent_id":421190241,
     "wof:placetype":"locality",

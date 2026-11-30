@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.86135,-11.10522,-68.82135,-11.06522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811366204081: \"83fec471-4df1-4190-a7fb-678a94388b03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -104,7 +110,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11498629
+        "gn:id":11498629,
+        "ovtr:id":"83fec471-4df1-4190-a7fb-678a94388b03"
     },
     "wof:country":"BO",
     "wof:geomhash":"b3413f1d46d8e29c1f722a4c11385c3b",
@@ -118,7 +125,7 @@
         }
     ],
     "wof:id":1259872133,
-    "wof:lastmodified":1566617934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Lucia",
     "wof:parent_id":1092008501,
     "wof:placetype":"locality",

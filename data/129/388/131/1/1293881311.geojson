@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.49309,-11.19352,-68.45309,-11.15352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864454733067: \"2c0b0e1b-2961-43e8-9f01-c9b1b5b6e2b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502867
+        "gn:id":11502867,
+        "ovtr:id":"2c0b0e1b-2961-43e8-9f01-c9b1b5b6e2b9"
     },
     "wof:country":"BO",
     "wof:geomhash":"a2c0db5de25865c79d9643ad28b87974",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293881311,
-    "wof:lastmodified":1566616350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia El Centrico",
     "wof:parent_id":1092008501,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.12721,-18.59057,-66.08721,-18.55057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952749220487: \"383d3c29-5010-4a48-a278-ff6d5994d4f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3922622
+        "gn:id":3922622,
+        "ovtr:id":"383d3c29-5010-4a48-a278-ff6d5994d4f9"
     },
     "wof:country":"BO",
     "wof:geomhash":"d2088ec5f823961287f5c8b736e09228",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344253935,
-    "wof:lastmodified":1566615785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calca Pampa",
     "wof:parent_id":1092008791,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.05333,-18.18667,-69.01333,-18.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899308897837: \"0908245d-868a-43c4-8589-ddc655bc84fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917544
+        "gn:id":3917544,
+        "ovtr:id":"0908245d-868a-43c4-8589-ddc655bc84fa"
     },
     "wof:country":"BO",
     "wof:geomhash":"8d838d0481a741e2050e5c724900592f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326962037,
-    "wof:lastmodified":1566615723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Chaina Chuto",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

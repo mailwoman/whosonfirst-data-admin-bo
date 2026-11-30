@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.69615,-18.20913,-68.65615,-18.16913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394514286546: \"60597b13-c388-4162-a14d-fe144adde5cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3968912
+        "gn:id":3968912,
+        "ovtr:id":"60597b13-c388-4162-a14d-fe144adde5cc"
     },
     "wof:country":"BO",
     "wof:geomhash":"5068aeda62993042400d4392c4c0fb34",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343284643,
-    "wof:lastmodified":1566615975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Jiltata Kkollu",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

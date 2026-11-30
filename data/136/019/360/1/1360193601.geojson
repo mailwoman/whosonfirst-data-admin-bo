@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.03667,-17.83667,-65.99667,-17.79667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028444992671: \"774cffa9-b92a-4a77-ad4c-32dd632d50bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920779
+        "gn:id":3920779,
+        "ovtr:id":"774cffa9-b92a-4a77-ad4c-32dd632d50bc"
     },
     "wof:country":"BO",
     "wof:geomhash":"c28f617b3fd832bee1c4b04b8897ddcf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360193601,
-    "wof:lastmodified":1566617412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chillcani",
     "wof:parent_id":421185047,
     "wof:placetype":"locality",

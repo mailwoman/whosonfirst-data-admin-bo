@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.71803,-11.26994,-68.67803,-11.22994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309049112044: \"aee94a51-113d-4c9d-b66f-46e4368d83e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11498762
+        "gn:id":11498762,
+        "ovtr:id":"aee94a51-113d-4c9d-b66f-46e4368d83e0"
     },
     "wof:country":"BO",
     "wof:geomhash":"bd9c549b4b4402619fdb29bbf3674f41",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276144355,
-    "wof:lastmodified":1566616504,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Choro",
     "wof:parent_id":1092008501,
     "wof:placetype":"locality",

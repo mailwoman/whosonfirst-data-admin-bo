@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.47575,-18.05106,-65.43575,-18.01106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887249007780: \"0b12252c-9381-4387-9b9f-a04c45e1deea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3902940
+        "gn:id":3902940,
+        "ovtr:id":"0b12252c-9381-4387-9b9f-a04c45e1deea"
     },
     "wof:country":"BO",
     "wof:geomhash":"fdfe083d065119a9fe45b400bc2c33e1",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1242781055,
-    "wof:lastmodified":1566617754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tintin",
     "wof:parent_id":1092006697,
     "wof:placetype":"locality",

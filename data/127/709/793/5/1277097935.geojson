@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.85333,-20.30333,-66.81333,-20.26333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853603997460: \"ec3236b8-e9e9-4727-9563-abb9b99914ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917228
+        "gn:id":3917228,
+        "ovtr:id":"ec3236b8-e9e9-4727-9563-abb9b99914ef"
     },
     "wof:country":"BO",
     "wof:geomhash":"ad9654759ad509aa11d60129b3ec2ab8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277097935,
-    "wof:lastmodified":1566616366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Hari Cocha",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.66074,-15.0147,-65.62074,-14.9747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907591646354: \"0a659d7e-d321-411c-89d2-ef26ac69e8eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3905660,
+        "ovtr:id":"0a659d7e-d321-411c-89d2-ef26ac69e8eb",
         "wk:page":"San_Ignacio_de_Moxos"
     },
     "wof:country":"BO",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293791325,
-    "wof:lastmodified":1566616109,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Ignacio de Moxo",
     "wof:parent_id":1092005839,
     "wof:placetype":"locality",

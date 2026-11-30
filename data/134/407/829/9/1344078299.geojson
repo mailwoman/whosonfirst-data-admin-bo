@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.9675,-19.38779,-65.9275,-19.34779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223014427144: \"89614537-92b2-4b1d-904e-3138a1640dba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920284
+        "gn:id":3920284,
+        "ovtr:id":"89614537-92b2-4b1d-904e-3138a1640dba"
     },
     "wof:country":"BO",
     "wof:geomhash":"38786d7ee64f0de857c0f8164a6b3def",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344078299,
-    "wof:lastmodified":1566615803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chullpa Khasa",
     "wof:parent_id":421177665,
     "wof:placetype":"locality",

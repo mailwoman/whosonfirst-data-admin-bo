@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.30532,-18.64326,-65.26532,-18.60326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015286430168: \"18f8c3a6-e738-4b8b-952e-dd075c114b40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3919148
+        "gn:id":3919148,
+        "ovtr:id":"18f8c3a6-e738-4b8b-952e-dd075c114b40"
     },
     "wof:country":"BO",
     "wof:geomhash":"ced17d61214f48f08950995112d055d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259597375,
-    "wof:lastmodified":1566617910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Copavilque",
     "wof:parent_id":421190241,
     "wof:placetype":"locality",

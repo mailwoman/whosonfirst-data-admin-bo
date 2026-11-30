@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.5312,-18.39453,-67.4912,-18.35453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001969836014: \"d68c89b9-6f2a-489f-ad0d-6cde8fa10697\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920549
+        "gn:id":3920549,
+        "ovtr:id":"d68c89b9-6f2a-489f-ad0d-6cde8fa10697"
     },
     "wof:country":"BO",
     "wof:geomhash":"aeb48412a66f6d056ce4e5db74bb0c30",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276979187,
-    "wof:lastmodified":1566616594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chocarasi",
     "wof:parent_id":1092008167,
     "wof:placetype":"locality",

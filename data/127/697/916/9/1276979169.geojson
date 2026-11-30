@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.4734,-18.98368,-67.4334,-18.94368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660230459851: \"2aeeb654-43ec-4594-afd8-5c8d2557e4e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914849
+        "gn:id":3914849,
+        "ovtr:id":"2aeeb654-43ec-4594-afd8-5c8d2557e4e1"
     },
     "wof:country":"BO",
     "wof:geomhash":"d8993c1d2bfd23d7253be4beba901c90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276979169,
-    "wof:lastmodified":1566616593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huano Pata",
     "wof:parent_id":1092008243,
     "wof:placetype":"locality",

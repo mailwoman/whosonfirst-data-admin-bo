@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.00611,-18.70556,-64.96611,-18.66556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976338486532: \"ba929855-543c-4131-bd61-f16cf4db1879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906243
+        "gn:id":3906243,
+        "ovtr:id":"ba929855-543c-4131-bd61-f16cf4db1879"
     },
     "wof:country":"BO",
     "wof:geomhash":"3603358ddf0fa71f4cf4ac101c56eafb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344074723,
-    "wof:lastmodified":1566615805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumicancha",
     "wof:parent_id":1092006241,
     "wof:placetype":"locality",

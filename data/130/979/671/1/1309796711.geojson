@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.50402,-19.82136,-63.46402,-19.78136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369566177523: \"53ee6f88-a4ec-4e56-a0e9-cfb47eb99050\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914397
+        "gn:id":3914397,
+        "ovtr:id":"53ee6f88-a4ec-4e56-a0e9-cfb47eb99050"
     },
     "wof:country":"BO",
     "wof:geomhash":"51f7b8d2133d226a52a890991e271166",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309796711,
-    "wof:lastmodified":1566617507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibamirapuijta",
     "wof:parent_id":1092009601,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.41917,-19.61152,-68.37917,-19.57152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806783955555: \"1cb8bb5d-9f78-4669-b431-ee79efe24e2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3911434
+        "gn:id":3911434,
+        "ovtr:id":"1cb8bb5d-9f78-4669-b431-ee79efe24e2b"
     },
     "wof:country":"BO",
     "wof:geomhash":"c6328121bfecb005253fe10d3cca7e23",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259884511,
-    "wof:lastmodified":1566617948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Livis Khota",
     "wof:parent_id":421177659,
     "wof:placetype":"locality",

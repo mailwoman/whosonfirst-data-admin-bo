@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.38667,-17.75333,-68.34667,-17.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790546702290: \"14db7618-f18d-448e-b5cb-071889e5137f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916739
+        "gn:id":3916739,
+        "ovtr:id":"14db7618-f18d-448e-b5cb-071889e5137f"
     },
     "wof:country":"BO",
     "wof:geomhash":"41bcb61c4f15e7f59d93959bbd6f7864",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225869023,
-    "wof:lastmodified":1566618041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Luphipe",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

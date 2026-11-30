@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.24322,-20.43596,-66.20322,-20.39596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701108735807: \"1f607cd0-a92e-413d-a733-1be138bb2991\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916698
+        "gn:id":3916698,
+        "ovtr:id":"1f607cd0-a92e-413d-a733-1be138bb2991"
     },
     "wof:country":"BO",
     "wof:geomhash":"36bf8c562887b25f5c34e66301918eec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326927203,
-    "wof:lastmodified":1566615624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Markiri",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

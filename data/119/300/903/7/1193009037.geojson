@@ -27,6 +27,12 @@
     "lbl:bbox":"-63.88667,-18.35333,-63.84667,-18.31333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030929114982: \"d5b6408d-6446-437d-ad44-2ad375f960ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3918295
+        "gn:id":3918295,
+        "ovtr:id":"d5b6408d-6446-437d-ad44-2ad375f960ac"
     },
     "wof:country":"BO",
     "wof:geomhash":"5c4759bffc554241a5ef92799b7b0baa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193009037,
-    "wof:lastmodified":1566616935,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Chacatial",
     "wof:parent_id":1092009661,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.18667,-17.82,-66.14667,-17.78",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863853652004: \"2803378c-ecf1-4703-90e7-a33251f75665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3922688
+        "gn:id":3922688,
+        "ovtr:id":"2803378c-ecf1-4703-90e7-a33251f75665"
     },
     "wof:country":"BO",
     "wof:geomhash":"6c9e946545bf46c338a0d5a38ee1aca8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226045831,
-    "wof:lastmodified":1566618026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calacaja",
     "wof:parent_id":1092006497,
     "wof:placetype":"locality",

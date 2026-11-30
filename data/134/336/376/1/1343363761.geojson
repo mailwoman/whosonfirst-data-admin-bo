@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.72508,-18.22178,-68.68508,-18.18178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366184653546: \"93276265-c180-4af9-8c35-32f395f59a24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3968909
+        "gn:id":3968909,
+        "ovtr:id":"93276265-c180-4af9-8c35-32f395f59a24"
     },
     "wof:country":"BO",
     "wof:geomhash":"98606f4a8ab2a0c63dc983273be80508",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343363761,
-    "wof:lastmodified":1566615757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Khala Kkollu",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.92175,-19.62223,-65.88175,-19.58223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052656638020: \"29c420f5-80ab-4c47-ba06-f5c05d249cd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920635
+        "gn:id":3920635,
+        "ovtr:id":"29c420f5-80ab-4c47-ba06-f5c05d249cd5"
     },
     "wof:country":"BO",
     "wof:geomhash":"1c9930508f3c3ed5313d4928acdf6985",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243575571,
-    "wof:lastmodified":1566617721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chiracoro",
     "wof:parent_id":421177665,
     "wof:placetype":"locality",

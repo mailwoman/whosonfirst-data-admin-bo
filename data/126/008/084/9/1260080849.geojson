@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.88667,-16.75333,-67.84667,-16.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061092945133: \"9a4632d6-45ac-40a9-bca4-f3fec4894537\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3921587
+        "gn:id":3921587,
+        "ovtr:id":"9a4632d6-45ac-40a9-bca4-f3fec4894537"
     },
     "wof:country":"BO",
     "wof:geomhash":"daf51d128fee9fff0cb6529a02ebc822",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260080849,
-    "wof:lastmodified":1566617032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cevollullo",
     "wof:parent_id":421177667,
     "wof:placetype":"locality",

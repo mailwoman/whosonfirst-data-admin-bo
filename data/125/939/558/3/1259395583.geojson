@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.37,-17.38667,-66.33,-17.34667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718973132240: \"95e748ed-719c-4105-a13d-39563a6ea47d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3922627
+        "gn:id":3922627,
+        "ovtr:id":"95e748ed-719c-4105-a13d-39563a6ea47d"
     },
     "wof:country":"BO",
     "wof:geomhash":"9f0c8e1c9659303dc595396bf0cb590b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259395583,
-    "wof:lastmodified":1566617834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calatrancani",
     "wof:parent_id":421197123,
     "wof:placetype":"locality",

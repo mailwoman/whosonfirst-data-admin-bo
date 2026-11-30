@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.00333,-17.82,-65.96333,-17.78",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515732524863: \"0975f5c0-62ef-4fd9-900d-143669bd22ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3903007
+        "gn:id":3903007,
+        "ovtr:id":"0975f5c0-62ef-4fd9-900d-143669bd22ae"
     },
     "wof:country":"BO",
     "wof:geomhash":"c78f61f59ecd91abbcd3bc16e45c8003",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276337819,
-    "wof:lastmodified":1566616463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tigrasca",
     "wof:parent_id":421185047,
     "wof:placetype":"locality",

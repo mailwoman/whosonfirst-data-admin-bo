@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.44242,-11.31298,-68.40242,-11.27298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704666578822: \"0bf64990-71fd-4659-b64d-fe4796dd7018\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502884
+        "gn:id":11502884,
+        "ovtr:id":"0bf64990-71fd-4659-b64d-fe4796dd7018"
     },
     "wof:country":"BO",
     "wof:geomhash":"c0ee2c6f8e256e89a012af0171f6bc54",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293876083,
-    "wof:lastmodified":1566616305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Certenejal",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

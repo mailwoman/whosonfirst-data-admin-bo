@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.89264,-21.38888,-63.85264,-21.34888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612940822515: \"49b15797-2e05-425b-bb21-624b962707fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924139
+        "gn:id":3924139,
+        "ovtr:id":"49b15797-2e05-425b-bb21-624b962707fc"
     },
     "wof:country":"BO",
     "wof:geomhash":"0257eff27bff9f33a064a5b5ec6fde87",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293868317,
-    "wof:lastmodified":1566616341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alto Ipaguazi",
     "wof:parent_id":1092010191,
     "wof:placetype":"locality",

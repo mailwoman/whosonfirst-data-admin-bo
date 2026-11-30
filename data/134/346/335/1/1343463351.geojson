@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.52407,-18.84867,-67.48407,-18.80867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743281698698: \"ae77f04a-e8f6-4939-8a34-3f0159dd6f6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3917403
+        "gn:id":3917403,
+        "ovtr:id":"ae77f04a-e8f6-4939-8a34-3f0159dd6f6b"
     },
     "wof:country":"BO",
     "wof:geomhash":"30b64dfdff912018d538ea02cc16c820",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343463351,
-    "wof:lastmodified":1566615807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Chuchulaya",
     "wof:parent_id":1092008243,
     "wof:placetype":"locality",

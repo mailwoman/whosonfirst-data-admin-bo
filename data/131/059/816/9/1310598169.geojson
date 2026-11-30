@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.74826,-18.3284,-65.70826,-18.2884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644684330904: \"08295fb3-7985-4df7-80dc-c9232a06d39e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3912480
+        "gn:id":3912480,
+        "ovtr:id":"08295fb3-7985-4df7-80dc-c9232a06d39e"
     },
     "wof:country":"BO",
     "wof:geomhash":"cbd2ae6fe59a162f236638bfa3e26767",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310598169,
-    "wof:lastmodified":1566617271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotaviri",
     "wof:parent_id":1092008737,
     "wof:placetype":"locality",

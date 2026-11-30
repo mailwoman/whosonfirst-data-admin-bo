@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.67,-17.00333,-67.63,-16.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456799276065: \"fc152047-5846-4d2d-85ab-f82d547d7d03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3923915
+        "gn:id":3923915,
+        "ovtr:id":"fc152047-5846-4d2d-85ab-f82d547d7d03"
     },
     "wof:country":"BO",
     "wof:geomhash":"eec926b78eb74c2fc807b1cb1a3e6219",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243369619,
-    "wof:lastmodified":1566617622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anquioma Alto",
     "wof:parent_id":421182435,
     "wof:placetype":"locality",

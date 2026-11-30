@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.84695,-19.2078,-67.80695,-19.1678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947017858740: \"f52057a6-c705-4339-b1fa-2ac8a6a82455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3913544
+        "gn:id":3913544,
+        "ovtr:id":"f52057a6-c705-4339-b1fa-2ac8a6a82455"
     },
     "wof:country":"BO",
     "wof:geomhash":"ecb57adfe45b9b4ebe42a1ed74152f49",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277108499,
-    "wof:lastmodified":1566616629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jarinilla de Umatia",
     "wof:parent_id":1092007893,
     "wof:placetype":"locality",

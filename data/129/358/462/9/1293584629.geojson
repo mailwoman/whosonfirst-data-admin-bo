@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.22,-17.90333,-64.18,-17.86333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143369056475: \"4c457c9d-32bd-485b-a1e1-9b816d6ca445\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3908755
+        "gn:id":3908755,
+        "ovtr:id":"4c457c9d-32bd-485b-a1e1-9b816d6ca445"
     },
     "wof:country":"BO",
     "wof:geomhash":"9a32891bb1f9ba605b5feb668df30486",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293584629,
-    "wof:lastmodified":1566616224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmazola",
     "wof:parent_id":1092009661,
     "wof:placetype":"locality",

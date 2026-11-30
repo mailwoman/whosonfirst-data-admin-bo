@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.58667,-18.23667,-65.54667,-18.19667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456483697643: \"f4bac696-262d-4595-be20-5f15b3424f01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3911504
+        "gn:id":3911504,
+        "ovtr:id":"f4bac696-262d-4595-be20-5f15b3424f01"
     },
     "wof:country":"BO",
     "wof:geomhash":"45c60a391ebefd0c2f9baee2ad92714d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226750657,
-    "wof:lastmodified":1566617965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limpia",
     "wof:parent_id":1092006697,
     "wof:placetype":"locality",

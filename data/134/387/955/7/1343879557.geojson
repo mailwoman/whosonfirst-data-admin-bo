@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.61647,-19.88068,-65.57647,-19.84068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144112040106: \"aab4d05e-5907-43bc-acef-abbba233c380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -201,7 +207,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3904591
+        "gn:id":3904591,
+        "ovtr:id":"aab4d05e-5907-43bc-acef-abbba233c380"
     },
     "wof:country":"BO",
     "wof:geomhash":"1affc6b87d0bf9ac17a70537157db720",
@@ -215,7 +222,7 @@
         }
     ],
     "wof:id":1343879557,
-    "wof:lastmodified":1566615963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sepultura",
     "wof:parent_id":1092008991,
     "wof:placetype":"locality",

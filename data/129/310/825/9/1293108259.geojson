@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.22532,-19.15135,-65.18532,-19.11135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613852505291: \"94e09385-8c64-48b3-ac6c-a98ef73e9396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3919198
+        "gn:id":3919198,
+        "ovtr:id":"94e09385-8c64-48b3-ac6c-a98ef73e9396"
     },
     "wof:country":"BO",
     "wof:geomhash":"89928f883bd579d36fbb1c6f918bb8b5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293108259,
-    "wof:lastmodified":1566616327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coochis",
     "wof:parent_id":421190241,
     "wof:placetype":"locality",

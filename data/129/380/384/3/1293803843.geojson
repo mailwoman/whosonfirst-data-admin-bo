@@ -26,6 +26,12 @@
     "lbl:bbox":"-62.6156,-19.66766,-62.5756,-19.62766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201327007106: \"96c3ce1f-953e-4c1c-bb9a-e31769924ab2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3922152
+        "gn:id":3922152,
+        "ovtr:id":"96c3ce1f-953e-4c1c-bb9a-e31769924ab2"
     },
     "wof:country":"BO",
     "wof:geomhash":"388f18834e72ce97d51ed5fc39ad6141",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293803843,
-    "wof:lastmodified":1566616308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capeatindi",
     "wof:parent_id":1092009601,
     "wof:placetype":"locality",

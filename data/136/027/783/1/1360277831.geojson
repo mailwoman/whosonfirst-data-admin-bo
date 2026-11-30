@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.20419,-11.41186,-68.16419,-11.37186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960491782878: \"657fce10-b97f-4465-a482-8b7581755e32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502923
+        "gn:id":11502923,
+        "ovtr:id":"657fce10-b97f-4465-a482-8b7581755e32"
     },
     "wof:country":"BO",
     "wof:geomhash":"c3da22ed15d290a58713795789bcf5d9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360277831,
-    "wof:lastmodified":1566617366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manguera",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

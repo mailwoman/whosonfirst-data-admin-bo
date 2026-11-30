@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.13454,-11.58142,-68.09454,-11.54142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603272854501: \"bad8ddeb-9017-42dd-8acb-3e87412132b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11503764
+        "gn:id":11503764,
+        "ovtr:id":"bad8ddeb-9017-42dd-8acb-3e87412132b6"
     },
     "wof:country":"BO",
     "wof:geomhash":"5bcb9c52a467d62da7c3c0f73e587def",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242599855,
-    "wof:lastmodified":1566617681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barraca Libertad",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

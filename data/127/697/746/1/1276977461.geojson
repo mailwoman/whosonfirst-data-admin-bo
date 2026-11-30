@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.04962,-11.71449,-68.00962,-11.67449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175092756777: \"e90aebe1-df9d-45d1-87f4-88bc60a5bb5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11503773
+        "gn:id":11503773,
+        "ovtr:id":"e90aebe1-df9d-45d1-87f4-88bc60a5bb5e"
     },
     "wof:country":"BO",
     "wof:geomhash":"12af1c3c370dc41705dba3e8247f11a0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276977461,
-    "wof:lastmodified":1566616590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Pugas",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

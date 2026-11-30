@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.32,-17.50333,-66.28,-17.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897787995066: \"f82ad1bb-469f-4a8f-8980-13ee616b53e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924074
+        "gn:id":3924074,
+        "ovtr:id":"f82ad1bb-469f-4a8f-8980-13ee616b53e1"
     },
     "wof:country":"BO",
     "wof:geomhash":"99695b47a2c6d04e7baf640e5e0607a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360187863,
-    "wof:lastmodified":1566617377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amiraya",
     "wof:parent_id":1092006497,
     "wof:placetype":"locality",

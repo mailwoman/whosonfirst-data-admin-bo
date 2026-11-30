@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.03289,-19.39732,-64.99289,-19.35732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986605055982: \"c440282d-19cd-442d-a3fe-aacf1b393289\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3907759
+        "gn:id":3907759,
+        "ovtr:id":"c440282d-19cd-442d-a3fe-aacf1b393289"
     },
     "wof:country":"BO",
     "wof:geomhash":"6c36f78429752a55d199c29e208988a5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276357477,
-    "wof:lastmodified":1566616479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pocopoco",
     "wof:parent_id":1092008843,
     "wof:placetype":"locality",

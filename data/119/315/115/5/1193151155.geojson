@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.54102,-20.00657,-64.50102,-19.96657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242078064729: \"3b844832-93d9-48d3-b892-7dab23619c64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3915151
+        "gn:id":3915151,
+        "ovtr:id":"3b844832-93d9-48d3-b892-7dab23619c64"
     },
     "wof:country":"BO",
     "wof:geomhash":"21e6ae2916bbefba759ac4c977b6df00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193151155,
-    "wof:lastmodified":1566616953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horcani",
     "wof:parent_id":1092005881,
     "wof:placetype":"locality",

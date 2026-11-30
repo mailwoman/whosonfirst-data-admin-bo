@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.57412,-18.43188,-66.53412,-18.39188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610359387296: \"932d469a-ac92-4ff6-9941-7e0a2c3e37db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3923980
+        "gn:id":3923980,
+        "ovtr:id":"932d469a-ac92-4ff6-9941-7e0a2c3e37db"
     },
     "wof:country":"BO",
     "wof:geomhash":"f7be1de8fefc90f9527432026506e3ad",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327225413,
-    "wof:lastmodified":1566615630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andavilque",
     "wof:parent_id":1092009153,
     "wof:placetype":"locality",

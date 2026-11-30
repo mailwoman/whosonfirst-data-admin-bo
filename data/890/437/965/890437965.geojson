@@ -16,6 +16,12 @@
     "lbl:bbox":"-66.73667,-17.33667,-66.69667,-17.29667",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911116034304: \"e4b4c2cb-7d1e-4747-a0f2-3960a7b3df4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,6 +43,7 @@
     "wof:concordances":{
         "gn:id":3919886,
         "gp:id":334026,
+        "ovtr:id":"e4b4c2cb-7d1e-4747-a0f2-3960a7b3df4e",
         "qs_pg:id":1047193
     },
     "wof:country":"BO",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":890437965,
-    "wof:lastmodified":1566617594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colchani",
     "wof:parent_id":1092006381,
     "wof:placetype":"locality",

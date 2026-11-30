@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.58667,-20.43667,-66.54667,-20.39667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055426023822: \"058a5296-673f-4c0f-b44b-e39d1bb3ccb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3912464
+        "gn:id":3912464,
+        "ovtr:id":"058a5296-673f-4c0f-b44b-e39d1bb3ccb1"
     },
     "wof:country":"BO",
     "wof:geomhash":"dfc391360b18dbd0ca7b5c4d0d983736",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243059357,
-    "wof:lastmodified":1566617741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumullani",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

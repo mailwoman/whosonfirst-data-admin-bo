@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.80333,-20.48667,-66.76333,-20.44667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064515585260: \"ca05b025-aa50-4c9c-826c-4c5baa9d7fe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901664
+        "gn:id":3901664,
+        "ovtr:id":"ca05b025-aa50-4c9c-826c-4c5baa9d7fe9"
     },
     "wof:country":"BO",
     "wof:geomhash":"ca0b3c772b49247b0cc34eb8ccf3f7a7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343756305,
-    "wof:lastmodified":1566615994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vilapujio",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

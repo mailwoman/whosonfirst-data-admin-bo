@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.3491,-20.14528,-66.3091,-20.10528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686149270757: \"33940b64-70ad-4100-884c-97a766d2e860\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3915937
+        "gn:id":3915937,
+        "ovtr:id":"33940b64-70ad-4100-884c-97a766d2e860"
     },
     "wof:country":"BO",
     "wof:geomhash":"a03e64d5cb320e0946a127f5db2af4c2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310226495,
-    "wof:lastmodified":1566617148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Waca",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

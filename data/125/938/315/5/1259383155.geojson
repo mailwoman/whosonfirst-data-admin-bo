@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.87,-16.13667,-68.83,-16.09667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633207374465: \"bd1551ae-7f96-4f43-b8ca-7e8bcd2f0c89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3904590
+        "gn:id":3904590,
+        "ovtr:id":"bd1551ae-7f96-4f43-b8ca-7e8bcd2f0c89"
     },
     "wof:country":"BO",
     "wof:geomhash":"5cf969b91e8d46ecde91e8743c78ed4f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259383155,
-    "wof:lastmodified":1566617826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saquena",
     "wof:parent_id":1092007507,
     "wof:placetype":"locality",

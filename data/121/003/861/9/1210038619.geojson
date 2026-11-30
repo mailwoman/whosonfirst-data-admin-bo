@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.43993,-11.49326,-68.39993,-11.45326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753546537505: \"6e79ae12-fa5f-40d2-8d9d-c260187b2206\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11502912
+        "gn:id":11502912,
+        "ovtr:id":"6e79ae12-fa5f-40d2-8d9d-c260187b2206"
     },
     "wof:country":"BO",
     "wof:geomhash":"317acb0c2f77f91518cad34fff4793b4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1210038619,
-    "wof:lastmodified":1566616921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto Alegre",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

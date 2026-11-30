@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.62,-17.95333,-65.58,-17.91333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984286873164: \"f111499b-0bcc-473f-811f-98ae430f046c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3920808
+        "gn:id":3920808,
+        "ovtr:id":"f111499b-0bcc-473f-811f-98ae430f046c"
     },
     "wof:country":"BO",
     "wof:geomhash":"f39103336c9811c03516d42bf0d1ae54",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209109435,
-    "wof:lastmodified":1566616886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilicchi",
     "wof:parent_id":85632623,
     "wof:placetype":"locality",

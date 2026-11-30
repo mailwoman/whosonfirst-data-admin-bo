@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.02,-17.38667,-66.98,-17.34667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450478406399: \"27734e36-a231-488a-8c2a-2bb1b6af385c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906011
+        "gn:id":3906011,
+        "ovtr:id":"27734e36-a231-488a-8c2a-2bb1b6af385c"
     },
     "wof:country":"BO",
     "wof:geomhash":"f3a4c7ae9d863ab7d9d15ac582bdfeb4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209839693,
-    "wof:lastmodified":1566616707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sallalli",
     "wof:parent_id":1092007257,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.37017,-19.64523,-65.33017,-19.60523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154899266929: \"b03de25b-fa3a-4831-a953-b1a24a946eb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3904348
+        "gn:id":3904348,
+        "ovtr:id":"b03de25b-fa3a-4831-a953-b1a24a946eb1"
     },
     "wof:country":"BO",
     "wof:geomhash":"a899409d3dc37bb10959e10c4b15ddc5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327155643,
-    "wof:lastmodified":1566615642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sicllani",
     "wof:parent_id":1092008843,
     "wof:placetype":"locality",

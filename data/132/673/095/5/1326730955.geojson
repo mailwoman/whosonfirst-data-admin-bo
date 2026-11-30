@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.28667,-17.75333,-68.24667,-17.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030537113446: \"6b511d90-4589-4012-8bc5-181f72105af8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924344
+        "gn:id":3924344,
+        "ovtr:id":"6b511d90-4589-4012-8bc5-181f72105af8"
     },
     "wof:country":"BO",
     "wof:geomhash":"fe25a0a1d93f69e34cfbf256d754023e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326730955,
-    "wof:lastmodified":1566615612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aimidonani",
     "wof:parent_id":1092008123,
     "wof:placetype":"locality",

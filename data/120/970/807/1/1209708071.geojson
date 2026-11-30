@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.25066,-12.02596,-68.21066,-11.98596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808849907281: \"31b3f681-5d5d-40bf-b5cd-a821747031c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3914442
+        "gn:id":3914442,
+        "ovtr:id":"31b3f681-5d5d-40bf-b5cd-a821747031c5"
     },
     "wof:country":"BO",
     "wof:geomhash":"e5d77b4b29a8475cb704a3941e3e338e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209708071,
-    "wof:lastmodified":1566616718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Humaita",
     "wof:parent_id":1092008461,
     "wof:placetype":"locality",

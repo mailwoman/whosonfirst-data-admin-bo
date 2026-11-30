@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.39998,-19.47753,-65.35998,-19.43753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801693687227: \"e4d6cba8-1ffb-4972-9c6f-db995c5b1d51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906944
+        "gn:id":3906944,
+        "ovtr:id":"e4d6cba8-1ffb-4972-9c6f-db995c5b1d51"
     },
     "wof:country":"BO",
     "wof:geomhash":"22afca6f79e7df30bfd79ca82f93e45e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209812359,
-    "wof:lastmodified":1566616895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quebrada Honda",
     "wof:parent_id":1092008843,
     "wof:placetype":"locality",

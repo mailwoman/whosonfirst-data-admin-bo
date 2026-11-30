@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.99879,-11.26973,-68.95879,-11.22973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572864937875: \"6c9f7085-48d3-4d13-95a4-fdab0557c01c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11498702
+        "gn:id":11498702,
+        "ovtr:id":"6c9f7085-48d3-4d13-95a4-fdab0557c01c"
     },
     "wof:country":"BO",
     "wof:geomhash":"7ebc5c58621709316d85ca71abe18087",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343284167,
-    "wof:lastmodified":1566615979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coba del Tigre",
     "wof:parent_id":1092008501,
     "wof:placetype":"locality",

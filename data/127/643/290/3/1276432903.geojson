@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.38099,-20.32443,-66.34099,-20.28443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248580968835: \"fca550bd-d3b7-43ac-9325-621b7242e9df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3916578
+        "gn:id":3916578,
+        "ovtr:id":"fca550bd-d3b7-43ac-9325-621b7242e9df"
     },
     "wof:country":"BO",
     "wof:geomhash":"f1e093c2d8da253fb6f655e81dd1f896",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276432903,
-    "wof:lastmodified":1566616404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia Pachij",
     "wof:parent_id":421177657,
     "wof:placetype":"locality",

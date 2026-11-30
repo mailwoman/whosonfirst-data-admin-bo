@@ -26,6 +26,12 @@
     "lbl:bbox":"-65.7463,-22.00987,-65.7063,-21.96987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464699789541: \"3a81ebec-87fd-43dd-8962-9c41ab65eafa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3912922
+        "gn:id":3912922,
+        "ovtr:id":"3a81ebec-87fd-43dd-8962-9c41ab65eafa"
     },
     "wof:country":"BO",
     "wof:geomhash":"4326b6924c3e9d2a0cf8bcc9a6a4d8cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293194953,
-    "wof:lastmodified":1566616335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kellaja",
     "wof:parent_id":421177661,
     "wof:placetype":"locality",

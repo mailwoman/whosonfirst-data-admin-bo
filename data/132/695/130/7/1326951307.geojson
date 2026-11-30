@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.04538,-18.54345,-66.00538,-18.50345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209648515273: \"46ac11c6-b788-4f80-8637-812e398495f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901158
+        "gn:id":3901158,
+        "ovtr:id":"46ac11c6-b788-4f80-8637-812e398495f3"
     },
     "wof:country":"BO",
     "wof:geomhash":"dc2361e2be6f7e3363296462a84bdc1c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326951307,
-    "wof:lastmodified":1566615626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yahuaci",
     "wof:parent_id":1092008791,
     "wof:placetype":"locality",

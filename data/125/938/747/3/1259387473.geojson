@@ -27,6 +27,12 @@
     "lbl:bbox":"-68.92,-18.45333,-68.88,-18.41333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670596716551: \"669c3bdb-dafb-40ed-bf9e-b13524e6f63e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3908653
+        "gn:id":3908653,
+        "ovtr:id":"669c3bdb-dafb-40ed-bf9e-b13524e6f63e"
     },
     "wof:country":"BO",
     "wof:geomhash":"8738569f72703435ec758f32d2aa4a9a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259387473,
-    "wof:lastmodified":1566617826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pampa Magachi",
     "wof:parent_id":421204017,
     "wof:placetype":"locality",

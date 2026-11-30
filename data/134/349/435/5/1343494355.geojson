@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.12256,-15.44568,-69.08256,-15.40568",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728273652284: \"57efa5ad-6900-4f61-a3ef-8ee65ebb3c74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3906795
+        "gn:id":3906795,
+        "ovtr:id":"57efa5ad-6900-4f61-a3ef-8ee65ebb3c74"
     },
     "wof:country":"BO",
     "wof:geomhash":"55f714ce4cf85b5f45dc9d116f82f5d1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343494355,
-    "wof:lastmodified":1566615830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quilihuyo",
     "wof:parent_id":1092007003,
     "wof:placetype":"locality",

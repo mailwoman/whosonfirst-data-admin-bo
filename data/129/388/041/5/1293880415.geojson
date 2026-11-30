@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.18897,-20.86135,-68.14897,-20.82135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191560021117: \"f02fa594-b047-48dd-a45a-a7d0b30cd50d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3901998
+        "gn:id":3901998,
+        "ovtr:id":"f02fa594-b047-48dd-a45a-a7d0b30cd50d"
     },
     "wof:country":"BO",
     "wof:geomhash":"c73024b1773ee0f75dbb7e58b5b9926d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293880415,
-    "wof:lastmodified":1566616347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uquilla",
     "wof:parent_id":421193357,
     "wof:placetype":"locality",
